@@ -1,0 +1,81 @@
+{
+  "projectType": "general",
+  "projectName": "Neovim Config",
+  "projectDescription": "A comprehensive Neovim configuration with LSP, custom keybindings, and Nushell integration",
+  "theme": "aspen",
+  "primaryColor": "#d65d0e",
+  "lightColor": "#fe8019",
+  "darkColor": "#af3a03",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "installation",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Configuration",
+        "pages": [
+          "configuration/core-settings",
+          "configuration/keybindings",
+          "configuration/plugin-management"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "features/lsp",
+          "features/telescope",
+          "features/harpoon",
+          "features/nushell",
+          "features/git-integration",
+          "features/formatting"
+        ]
+      },
+      {
+        "group": "Plugins",
+        "pages": [
+          "plugins/navigation",
+          "plugins/editing",
+          "plugins/ui",
+          "plugins/development"
+        ]
+      },
+      {
+        "group": "Customization",
+        "pages": [
+          "customization/themes",
+          "customization/advanced"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "LSP integration with Mason and lsp-zero",
+    "Telescope fuzzy finder for fast navigation",
+    "Harpoon for quick file switching",
+    "Custom Nushell shell integration",
+    "Multiple color schemes (Gruvbox, Nord, Rose Pine, etc.)",
+    "Git integration with Neogit and Gitsigns",
+    "Treesitter for enhanced syntax highlighting",
+    "Code formatting with Conform",
+    "Smart keybindings for efficient editing"
+  ],
+  "publicApiSurface": [
+    "require('fastfist')",
+    "require('fastfist.remap')",
+    "require('fastfist.packer')",
+    "require('fastfist.set')",
+    "require('fastfist.nushell').setup()",
+    "require('fastfist.additional-schemas')",
+    "<leader>m - Add file to Harpoon",
+    "<C-p> - Telescope find files",
+    "<C-n> - Run with Nushell",
+    "<leader>f - Format code",
+    "gd - Go to definition",
+    "K - Hover documentation"
+  ]
+}
